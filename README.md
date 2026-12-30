@@ -22,6 +22,8 @@
   <strong>LoRA fine-tuning of DA3 Mono Metric Large for underwater metric depth estimation — integrated into a full AUV target localisation pipeline with YOLOv11-seg and SQ-UKF tracking.</strong>
 </p>
 
+**Result:** 59% lower AbsRel than zero-shot DA3 (0.774 → 0.320) on the unseen MIMIR-UW SeaFloor benchmark, with δ<1.25 rising from 0.94% to 56.8%.
+
 > **Fork of [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3).** All fine-tuning, evaluation, and AUV integration code lives in [`train/`](train/).
 
 ---
